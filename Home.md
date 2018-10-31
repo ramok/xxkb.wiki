@@ -12,3 +12,4 @@ While project from sourceforge looks like abandoned, this repository is collecti
 ```
 * Add [patch](https://sourceforge.net/p/xxkb/patches/3/) 'Add layout state output to another process' by [Vladimir Rudnyh](https://sourceforge.net/u/dreadatour/profile)
 * Add [Estonian language flags](https://sourceforge.net/p/xxkb/feature-requests/6/) by [Dknight](https://sourceforge.net/u/dknight1/profile/)
+* Add Poland anguage flags from Gentoo port
