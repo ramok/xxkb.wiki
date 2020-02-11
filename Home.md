@@ -4,7 +4,7 @@ While project from sourceforge looks like abandoned, this repository is collecti
 
 ## Changes
 * Some Debian package patches merged
-* Add option `XXkb.keymask.cycle`. Usefull if you have more then two layouts.
+* Add option `XXkb.keymask.cycle`. Usefull if you have more then two layouts. This added possibility to use hotkey for changing layouts in cycle. Otherwise you forced use mouse for this.
 
   For example, if you have `CapsLock` as layout switch adding this option make `Ctrl-CapsLock` cyclic chaining layouts.
 `~/.xxkbrc`
