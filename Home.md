@@ -16,3 +16,4 @@ While project from sourceforge looks like abandoned, this repository is collecti
 Usefull to show up layout status in **dzen2**, **xmodbar** and so on in tiling windows managers like **xmonad**, **awesome**, ...
 * Add [Estonian language flags](https://sourceforge.net/p/xxkb/feature-requests/6/) by [Dknight](https://sourceforge.net/u/dknight1/profile/)
 * Add Poland language flags from Gentoo port
+* Add [Czech language flags](https://github.com/ramok/xxkb/pull/3) by [ANtlord](https://github.com/ANtlord)
